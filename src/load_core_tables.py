@@ -10,10 +10,6 @@ USERNAME = "sa"
 PASSWORD = "Thuande@2026SQL"
 
 RAW_PATH = "data/raw"
-
-
-
-
 connection_string = (
     "DRIVER={ODBC Driver 18 for SQL Server};"
     f"SERVER={SERVER};"
